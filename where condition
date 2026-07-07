@@ -1,0 +1,38 @@
+create database college;
+use college;
+create table student(
+std_id int primary key,
+std_name varchar(30),
+std_age int,
+dept_name varchar(20),
+std_mark int
+);
+desc student;
+
+insert into student vaules
+(101,'vijay',20,'B.Com',85),
+(102,'dhana',21,'BCA',80),
+(103,'dhilip',22,'BSC',90),
+(104,'akshaya',20,'B.Com',75),
+(105,'yuvashree',21,'BBA',70);
+
+select * from student;
+output
+std_id   std_name   std_age   dept_name  std_mark
+101      vijay        20       B.Com        85
+102      dhana        21       BCA          80
+103      dhilip       22       BSC          90
+104      akshaya      20       B.Com        75
+105      yuvashree    21       BBA          70
+
+#Select using where condition
+Select * from student where dept_name = 'B.Com';
+
+#Update using where condition
+Update student set std_mark = 95 where std_id =101;
+
+#Delete using where condition
+Delect from student where std_id = 104;
+
+
+
